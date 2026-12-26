@@ -149,6 +149,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*Brawl Stars · Updated 2026-12-25 · Shared under the MIT License*
+*Brawl Stars · Updated 2026-12-26 · Shared under the MIT License*
 
-<!-- rev 2026-12-25 -->
+<!-- rev 2026-12-26 -->
